@@ -1,1 +1,1 @@
-The idea is that the user can manage tasks, that have a limit date, and can be marked as complete. Also each task can be marked with tags. Users have to register and sign in to use the app.
+The idea is that the user can manage tasks, that have a limit date, and can be marked as complete. Each task has a description and a limit datetime. Also each task can be marked with tags. Users have to register and sign in to use the app.
